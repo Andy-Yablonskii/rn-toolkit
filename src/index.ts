@@ -15,3 +15,16 @@ export {
   getScreenDimensions,
   platformSelect,
 } from './utils/platform';
+
+export {
+  lightHaptic,
+  mediumHaptic,
+  heavyHaptic,
+  notificationHaptic,
+} from './utils/haptics';
+
+export {
+  formatCurrency,
+  formatPhone,
+  formatRelativeDate,
+} from './utils/formatters';
