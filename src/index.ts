@@ -2,6 +2,7 @@
 export { useDebounce } from './hooks/useDebounce';
 export { useKeyboard } from './hooks/useKeyboard';
 export { useAppState } from './hooks/useAppState';
+export { useStorage } from './hooks/useStorage';
 
 // Utils
 export {
