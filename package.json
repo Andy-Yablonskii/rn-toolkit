@@ -1,6 +1,6 @@
 {
   "name": "@ay-dev/rn-toolkit",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "A collection of React Native hooks and utilities",
   "main": "src/index.ts",
   "types": "src/index.ts",
